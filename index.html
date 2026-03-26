@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdumalikjon & Mohlaroyim - Taklifnoma</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;600&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --pink-light: #fff0f3;
+            --pink-main: #ffb4c2;
+            --gold: #d4af37;
+            --text-color: #5a4a42;
+        }
+
+        body {
+            margin: 0; padding: 0;
+            background-color: var(--pink-light);
+            font-family: 'Montserrat', sans-serif;
+            color: var(--text-color);
+            display: flex; justify-content: center; align-items: center;
+            min-height: 100vh; overflow-x: hidden;
+        }
+
+        /* Bahoriy gul barglari animatsiyasi */
+        .petal {
+            position: fixed; background: #ffc0cb; border-radius: 150% 0 150% 0;
+            opacity: 0.4; z-index: -1; animation: fall linear infinite;
+        }
+        @keyframes fall {
+            0% { transform: translateY(-10vh) rotate(0deg); }
+            100% { transform: translateY(110vh) rotate(360deg); }
+        }
+
+        .card {
+            width: 85%; max-width: 450px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 50px 30px;
+            border-radius: 50px 50px 0 0;
+            box-shadow: 0 20px 60px rgba(255, 180, 194, 0.3);
+            border: 2px solid white;
+            position: relative;
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+
+        /* Kelin-kuyov ikonka qismi */
+        .avatar-box {
+            width: 120px; height: 120px;
+            margin: 0 auto 20px;
+            background: var(--pink-light);
+            border-radius: 50%;
+            display: flex; justify-content: center; align-items: center;
+            border: 2px dashed var(--pink-main);
+            position: relative;
+        }
+        .avatar-box svg { width: 70px; fill: var(--pink-main); }
+
+        .title { font-size: 0.8rem; letter-spacing: 4px; color: var(--pink-main); font-weight: 600; margin-bottom: 10px; }
+
+        .names {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3.5rem;
+            color: var(--gold);
+            line-height: 1.2;
+            margin: 10px 0;
+        }
+
+        .main-text {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin: 30px 0;
+            color: #7a6a62;
+        }
+
+        .info-block {
+            border-top: 1px solid #eee;
+            border-bottom: 1px solid #eee;
+            padding: 20px 0;
+            margin: 25px 0;
+        }
+
+        .date { font-size: 1.5rem; font-weight: 600; color: var(--text-color); }
+        .location { margin-top: 15px; font-size: 1rem; color: #888; }
+        .location b { color: var(--text-color); }
+
+        #countdown {
+            display: flex; justify-content: space-around;
+            margin: 30px 0; padding: 15px;
+            background: var(--pink-light);
+            border-radius: 20px;
+        }
+        .time-box span { display: block; font-size: 1.3rem; font-weight: bold; color: var(--pink-main); }
+        .time-box label { font-size: 0.7rem; color: #999; text-transform: uppercase; }
+
+        .music-btn {
+            background: var(--pink-main);
+            color: white; border: none;
+            padding: 12px 25px; border-radius: 30px;
+            cursor: pointer; font-family: 'Montserrat', sans-serif;
+            transition: 0.3s; box-shadow: 0 5px 15px rgba(255, 180, 194, 0.4);
+        }
+        .music-btn:hover { transform: scale(1.05); background: #f0a0b0; }
+        
+        .map-btn {
+            display: block; margin-top: 15px; color: var(--gold);
+            text-decoration: none; font-size: 0.9rem; font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+<audio id="weddingMusic" loop>
+    <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3" type="audio/mpeg">
+</audio>
+
+<div class="card">
+    <div class="avatar-box">
+        <svg viewBox="0 0 512 512"><path d="M256 72c-39.8 0-72 32.2-72 72s32.2 72 72 72 72-32.2 72-72-32.2-72-72-72zm-72 160c-44.2 0-80 35.8-80 80v48c0 17.7 14.3 32 32 32h240c17.7 0 32-14.3 32-32v-48c0-44.2-35.8-80-80-80h-144z"/></svg>
+    </div>
+
+    <div class="title">TAKDIRNING GO'ZAL HADYASI</div>
+
+    <div class="names">
+        Abdumalikjon <br>
+        <span style="font-size: 1.5rem;">&</span> <br>
+        Mohlaroyim
+    </div>
+
+    <div class="main-text">
+        "Ikki qalbning rishtasi bog'langan ushbu muqaddas kunda, hayotimizning eng go'zal sahifasini siz azizlar bilan birgalikda ochmoqchimiz. 
+        Quvonchimizga sherik bo'lishingiz biz uchun chinakam baxtdir."
+    </div>
+
+    <div class="info-block">
+        <div class="date">03 . 05 . 2026</div>
+        <div style="margin-top: 5px; font-weight: 600;">YAKSHANBA, SOAT 18:00</div>
+        
+        <div class="location">
+            📍 <b>Marg'ilon shahri</b> <br>
+            "Tantanalar uyi" restorani <br>
+            (Mo'ljal: Vakzal yonida)
+        </div>
+    </div>
+
+    <div id="countdown">
+        <div class="time-box"><span id="days">00</span><label>Kun</label></div>
+        <div class="time-box"><span id="hours">00</span><label>Soat</label></div>
+        <div class="time-box"><span id="mins">00</span><label>Daqiqa</label></div>
+    </div>
+
+    <button class="music-btn" onclick="playMusic()" id="btnText">🎵 Musiqani yoqish</button>
+    <a href="https://maps.google.com" class="map-btn">Manzilni xaritada ko'rish ➔</a>
+</div>
+
+<script>
+    // Gul barglari animatsiyasini yaratish
+    function createPetal() {
+        const petal = document.createElement('div');
+        petal.classList.add('petal');
+        petal.style.left = Math.random() * 100 + 'vw';
+        petal.style.width = Math.random() * 15 + 5 + 'px';
+        petal.style.height = petal.style.width;
+        petal.style.animationDuration = Math.random() * 3 + 3 + 's';
+        document.body.appendChild(petal);
+        setTimeout(() => petal.remove(), 6000);
+    }
+    setInterval(createPetal, 400);
+
+    // Musiqa boshqaruvi
+    const audio = document.getElementById("weddingMusic");
+    const btn = document.getElementById("btnText");
+
+    function playMusic() {
+        if (audio.paused) {
+            audio.play();
+            btn.innerHTML = "⏸ Musiqani to'xtatish";
+        } else {
+            audio.pause();
+            btn.innerHTML = "🎵 Musiqani yoqish";
+        }
+    }
+
+    // Ortga hisoblash
+    const target = new Date("May 3, 2026 18:00:00").getTime();
+    setInterval(() => {
+        const now = new Date().getTime();
+        const diff = target - now;
+        document.getElementById("days").innerText = Math.floor(diff / (1000 * 60 * 60 * 24));
+        document.getElementById("hours").innerText = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        document.getElementById("mins").innerText = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+    }, 1000);
+</script>
+
+</body>
+</html>
